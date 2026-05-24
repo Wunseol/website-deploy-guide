@@ -60,5 +60,5 @@ website-deploy-guide/
 
 ## 📋 问题反馈
 
-- [提交 Bug](../../issues/new?template=bug_report.md)
-- [功能建议](../../issues/new?template=feature_request.md)
+- [提交 Bug](/issues/new?template=bug_report.md)
+- [功能建议](/issues/new?template=feature_request.md)
